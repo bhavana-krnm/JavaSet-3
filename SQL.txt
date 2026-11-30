@@ -1,0 +1,21 @@
+1. create database store_db;
+
+use store_db;
+
+2. create table products(
+    product_id int,
+    product_name varchar(100),
+    category varchar(50),
+    price double,
+    stock_quantity int
+   );
+
+3. insert into products
+   values(201,'Laptop','Electronics',45000,20);
+
+4. select * from products
+   where price > 1000;
+
+5. update products
+   set stock_quantity = 50
+   where product_id = 201;
